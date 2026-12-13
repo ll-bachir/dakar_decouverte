@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dakar Découverte - Les lieux</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="bg-gray-50 font-sans text-gray-800">
+    <!-- En-tête / navigation -->
+    <header class="bg-white shadow">
+      <nav class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:justify-between">
+        <a href="index.html" class="text-2xl font-bold text-orange-600">Dakar Découverte</a>
+        <ul class="flex gap-2 text-sm font-medium sm:text-base">
+          <li><a href="index.html" class="rounded-md px-3 py-2 hover:bg-orange-100 hover:text-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-400">Accueil</a></li>
+          <li><a href="lieux.html" class="rounded-md px-3 py-2 text-orange-600 hover:bg-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-400">Les lieux</a></li>
+          <li><a href="proposer.html" class="rounded-md px-3 py-2 hover:bg-orange-100 hover:text-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-400">Proposer un lieu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Titre -->
+    <section class="bg-orange-500 px-4 py-10 text-center text-white">
+      <h1 class="text-3xl font-bold sm:text-4xl">Les lieux à découvrir</h1>
+      <p class="mt-2 text-orange-50">Culture, loisirs, nature et restauration dans la région de Dakar.</p>
+    </section>
+
+    <!-- Grille de cartes -->
+    <main class="mx-auto max-w-6xl px-4 py-12">
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/goree.jpg" alt="Île de Gorée" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-700">Culture</span>
+            <h2 class="mt-3 text-xl font-semibold">Île de Gorée</h2>
+            <p class="mt-1 text-sm text-gray-500">Gorée, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Île chargée d'histoire, célèbre pour la Maison des Esclaves et ses ruelles colorées.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/renaissance.jpg" alt="Monument de la Renaissance Africaine" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-700">Culture</span>
+            <h2 class="mt-3 text-xl font-semibold">Monument de la Renaissance Africaine</h2>
+            <p class="mt-1 text-sm text-gray-500">Ouakam, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Statue monumentale offrant une vue panoramique sur la ville et l'océan.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/lac-rose.jpg" alt="Lac Rose" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700">Nature</span>
+            <h2 class="mt-3 text-xl font-semibold">Lac Rose</h2>
+            <p class="mt-1 text-sm text-gray-500">Niaga, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Lac aux eaux rosées, bordé de dunes, où l'on récolte le sel.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/musee.jpg" alt="Musée des Civilisations noires" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-700">Culture</span>
+            <h2 class="mt-3 text-xl font-semibold">Musée des Civilisations noires</h2>
+            <p class="mt-1 text-sm text-gray-500">Plateau, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Grand musée consacré aux arts et aux cultures du continent africain et de sa diaspora.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/ngor.jpg" alt="Plage de Ngor" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-700">Loisirs</span>
+            <h2 class="mt-3 text-xl font-semibold">Plage de Ngor</h2>
+            <p class="mt-1 text-sm text-gray-500">Ngor, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Plage idéale pour se baigner, surfer ou prendre une pirogue vers l'île de Ngor.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+        <article class="flex flex-col overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
+          <img src="/images/soumbedioune.jpg" alt="Quai de pêche de Soumbédioune" class="h-48 w-full bg-gray-200 object-cover" />
+          <div class="flex flex-1 flex-col p-5">
+            <span class="w-fit rounded-full bg-red-100 px-3 py-1 text-xs font-semibold text-red-700">Restauration</span>
+            <h2 class="mt-3 text-xl font-semibold">Quai de pêche de Soumbédioune</h2>
+            <p class="mt-1 text-sm text-gray-500">Corniche Ouest, Dakar</p>
+            <p class="mt-3 flex-1 text-gray-600">Pirogues colorées, poisson frais et grillades à déguster face à la mer.</p>
+            <a href="lieu.html" class="mt-4 w-fit rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 py-6 text-center text-sm text-gray-300">
+      © 2026 Dakar Découverte
+    </footer>
+  </body>
+</html>
