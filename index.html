@@ -1,13 +1,14 @@
 <!doctype html>
 <html lang="fr">
   <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dakar Découverte - Accueil</title>
     <script type="module" src="/src/main.js"></script>
   </head>
   <body class="bg-gray-50 font-sans text-gray-800">
-    
+    <!-- En-tête / navigation -->
     <header class="bg-white shadow">
       <nav class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:justify-between">
         <a href="index.html" class="text-2xl font-bold text-orange-600">Dakar Découverte</a>
@@ -19,9 +20,16 @@
       </nav>
     </header>
 
-    
-    <section class="bg-orange-500 px-4 py-16 text-center text-white sm:py-24">
-      <div class="mx-auto max-w-3xl">
+    <!-- Présentation avec image de fond -->
+    <section
+      class="relative bg-cover bg-center px-4 py-24 text-center text-white sm:py-32"
+      style="background-image: url('/images/Dakar.jpg')"
+    >
+      <!-- Voile sombre pour la lisibilité -->
+      <div class="absolute inset-0 bg-black/50"></div>
+
+      <!-- Contenu au-dessus du voile -->
+      <div class="relative mx-auto max-w-3xl">
         <h1 class="text-3xl font-bold sm:text-5xl">Découvrez les merveilles de Dakar</h1>
         <p class="mt-4 text-lg text-orange-50">
           Dakar Découverte aide les habitants et les visiteurs à trouver des lieux à explorer dans la région de Dakar :
@@ -38,7 +46,7 @@
       </div>
     </section>
 
-    
+    <!-- Lieux mis en avant -->
     <main class="mx-auto max-w-6xl px-4 py-12">
       <h2 class="mb-8 text-center text-2xl font-bold sm:text-3xl">Quelques lieux à découvrir</h2>
 
@@ -61,14 +69,14 @@
             <h3 class="mt-3 text-xl font-semibold">Monument de la Renaissance Africaine</h3>
             <p class="mt-1 text-sm text-gray-500">Ouakam, Dakar</p>
             <p class="mt-3 text-gray-600">Statue monumentale offrant une vue panoramique sur la ville et l'océan.</p>
-goree.jpg            <a href="lieu.html" class="mt-4 inline-block rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
+            <a href="lieu.html" class="mt-4 inline-block rounded-md bg-orange-600 px-4 py-2 text-sm font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-2 focus:ring-orange-400">Voir la fiche</a>
           </div>
         </article>
 
         <article class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
           <img src="/images/lac-rose.jpg" alt="Lac Rose" class="h-48 w-full bg-gray-200 object-cover" />
           <div class="p-5">
-            <span class="rounded-full bg-orange-100 px-3 py-1 text-xs font-semibold text-orange-700">Nature</span>
+            <span class="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700">Nature</span>
             <h3 class="mt-3 text-xl font-semibold">Lac Rose</h3>
             <p class="mt-1 text-sm text-gray-500">Niaga, Dakar</p>
             <p class="mt-3 text-gray-600">Lac aux eaux rosées, bordé de dunes, où l'on récolte le sel.</p>
