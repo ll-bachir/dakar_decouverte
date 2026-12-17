@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dakar Découverte - Proposer un lieu</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body class="bg-gray-50 font-sans text-gray-800">
+    <!-- En-tête / navigation -->
+    <header class="bg-white shadow">
+      <nav class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-4 py-4 sm:flex-row sm:justify-between">
+        <a href="index.html" class="text-2xl font-bold text-orange-600">Dakar Découverte</a>
+        <ul class="flex gap-2 text-sm font-medium sm:text-base">
+          <li><a href="index.html" class="rounded-md px-3 py-2 hover:bg-orange-100 hover:text-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-400">Accueil</a></li>
+          <li><a href="lieux.html" class="rounded-md px-3 py-2 hover:bg-orange-100 hover:text-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-400">Les lieux</a></li>
+          <li><a href="proposer.html" class="rounded-md px-3 py-2 text-orange-600 hover:bg-orange-100 focus:outline-none focus:ring-2 focus:ring-orange-400">Proposer un lieu</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Titre -->
+    <section class="bg-orange-500 px-4 py-10 text-center text-white">
+      <h1 class="text-3xl font-bold sm:text-4xl">Proposer un lieu</h1>
+      <p class="mt-2 text-orange-50">Vous connaissez une belle adresse à Dakar ? Partagez-la avec nous.</p>
+    </section>
+
+    <!-- Formulaire -->
+    <main class="mx-auto max-w-2xl px-4 py-12">
+      <form action="#" method="post" class="space-y-6 rounded-xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+
+        <div>
+          <label for="nom" class="block text-sm font-semibold">Nom du lieu</label>
+          <input type="text" id="nom" name="nom" required placeholder="Ex : Île de Gorée"
+            class="mt-2 w-full rounded-md border border-gray-300 px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+
+        <div>
+          <label for="categorie" class="block text-sm font-semibold">Catégorie</label>
+          <select id="categorie" name="categorie" required
+            class="mt-2 w-full rounded-md border border-gray-300 bg-white px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400">
+            <option value="">Choisir une catégorie</option>
+            <option value="culture">Culture</option>
+            <option value="loisirs">Loisirs</option>
+            <option value="nature">Nature</option>
+            <option value="restauration">Restauration</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="adresse" class="block text-sm font-semibold">Adresse ou zone</label>
+          <input type="text" id="adresse" name="adresse" required placeholder="Ex : Ngor, Dakar"
+            class="mt-2 w-full rounded-md border border-gray-300 px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+
+        <div>
+          <label for="description" class="block text-sm font-semibold">Description</label>
+          <textarea id="description" name="description" rows="5" required placeholder="Décrivez le lieu en quelques phrases"
+            class="mt-2 w-full rounded-md border border-gray-300 px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400"></textarea>
+        </div>
+
+        <div>
+          <label for="image" class="block text-sm font-semibold">
+            Adresse de l'image <span class="font-normal text-gray-500">(facultatif)</span>
+          </label>
+          <input type="url" id="image" name="image" placeholder="https://exemple.com/photo.jpg"
+            class="mt-2 w-full rounded-md border border-gray-300 px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+
+        <div>
+          <label for="horaires" class="block text-sm font-semibold">Horaires</label>
+          <input type="text" id="horaires" name="horaires" required placeholder="Ex : Tous les jours, 9h à 18h (ou à vérifier sur place)"
+            class="mt-2 w-full rounded-md border border-gray-300 px-4 py-2 hover:border-orange-400 focus:border-orange-500 focus:outline-none focus:ring-2 focus:ring-orange-400" />
+        </div>
+
+        <div class="flex flex-col gap-3 sm:flex-row sm:justify-end">
+          <a href="lieux.html" class="rounded-md border border-gray-300 px-5 py-3 text-center font-semibold text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-orange-400">
+            Annuler
+          </a>
+          <button type="submit" class="rounded-md bg-orange-600 px-5 py-3 font-semibold text-white hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-orange-200">
+            Envoyer la proposition
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 py-6 text-center text-sm text-gray-300">
+      © 2026 Dakar Découverte
+    </footer>
+  </body>
+</html>
